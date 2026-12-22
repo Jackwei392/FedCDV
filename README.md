@@ -2,6 +2,8 @@
 
 PyTorch implementation of FedCDV, an unsupervised method for federated graph anomaly detection. FedCDV trains a Context-aware Encoder and a Distribution-aware Autoencoder with FedAvg. Each client then scores its nodes from two views, the Local-Context Deviation View and the Distributional Deviation View, and a node receives a high anomaly score if it deviates strongly in either view.
 
+![Overall framework of FedCDV](framework.png)
+
 ## Requirements
 
 The code was run with the following versions.
@@ -25,6 +27,7 @@ FedCDV runs on the CPU. No GPU is needed.
 | `utils.py` | Data loading, client-local preprocessing, W-AUROC, and W-AP |
 | `dataset/` | The six datasets |
 | `partitions/` | The METIS partitions used in the paper |
+| `framework.png` | The framework figure shown above |
 
 ## Datasets
 
