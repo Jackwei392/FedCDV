@@ -1,4 +1,4 @@
-# FedCDV: Federated Graph Anomaly Detection via Complementary Deviation Views
+# FedCDV: Federated Complementary Deviation Views for Graph Anomaly Detection
 
 PyTorch implementation of FedCDV, an unsupervised method for federated graph anomaly detection. FedCDV trains a Context-aware Encoder and a Distribution-aware Autoencoder with FedAvg. Each client then scores its nodes from two views, the Local-Context Deviation View and the Distributional Deviation View, and a node receives a high anomaly score if it deviates strongly in either view.
 
